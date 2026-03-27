@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nctn62.netlify.app/sitemap.xml
